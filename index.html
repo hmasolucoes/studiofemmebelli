@@ -87,7 +87,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--y);outline-offset:3
 .orb.o2{right:-140px;top:48%;left:auto;animation-duration:23s;background:radial-gradient(closest-side,rgba(180,120,40,.28),transparent)}
 @keyframes dr{from{transform:translate3d(0,0,0)}to{transform:translate3d(40px,120px,0)}}
 #rain{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
-#rain i{position:absolute;top:-30px;display:block;background:linear-gradient(135deg,#FFF1C2,#D9B45F 55%,#8C6A22);opacity:.85;will-change:transform;animation:fl linear infinite}
+#rain i{position:absolute;top:-30px;display:block;background:linear-gradient(135deg,#FFF1C2,#D9B45F 55%,#8C6A22);opacity:.6;will-change:transform;animation:fl linear infinite}
 #rain i.p{width:11px;height:15px;border-radius:80% 0 80% 0}
 #rain i.d{width:7px;height:7px;transform:rotate(45deg);border-radius:1px}
 @keyframes fl{0%{transform:translate3d(0,-30px,0) rotate(0)}50%{transform:translate3d(var(--x),55vh,0) rotate(200deg)}100%{transform:translate3d(calc(var(--x)*-.6),115vh,0) rotate(400deg)}}
@@ -128,5 +128,5 @@ function ld(v){if(!v.src&&v.dataset.src){v.src=v.dataset.src}}
 if(!('IntersectionObserver' in window)||rm)return;
 var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting){ld(v);var p=v.play();if(p&&p.catch)p.catch(function(){})}else{v.pause()}})},{root:document.getElementById('rail'),threshold:.55});
 vs.forEach(function(v){v.muted=true;io.observe(v)})})();</script>
-<script>(function(){var r=document.getElementById('rain');if(!r||matchMedia('(prefers-reduced-motion:reduce)').matches)return;for(var i=0;i<26;i++){var e=document.createElement('i');e.className=i%3?'p':'d';var sz=.6+Math.random()*.9;e.style.cssText='left:'+(Math.random()*100)+'%;--x:'+((Math.random()*80-40)|0)+'px;animation-duration:'+(9+Math.random()*9)+'s;animation-delay:-'+(Math.random()*16)+'s;opacity:'+(.45+Math.random()*.5)+';scale:'+sz;r.appendChild(e)}})()</script></body>
+<script>(function(){var r=document.getElementById('rain');if(!r||matchMedia('(prefers-reduced-motion:reduce)').matches)return;for(var i=0;i<9;i++){var e=document.createElement('i');e.className=i%3?'p':'d';var sz=.6+Math.random()*.9;e.style.cssText='left:'+(Math.random()*100)+'%;--x:'+((Math.random()*80-40)|0)+'px;animation-duration:'+(14+Math.random()*10)+'s;animation-delay:-'+(Math.random()*16)+'s;opacity:'+(.3+Math.random()*.35)+';scale:'+(sz*.8);r.appendChild(e)}})()</script></body>
 </html>
