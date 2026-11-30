@@ -31,7 +31,7 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
 .sub{margin:12px 0 24px;color:var(--mut);font:italic 500 14px/1.35 "Cormorant Garamond",Inter,serif;letter-spacing:0}
 .sp{position:absolute;width:3px;height:3px;border-radius:50%;background:#F6DE9C;box-shadow:0 0 6px 1px rgba(246,222,156,.8);opacity:0;animation:tw 4.5s ease-in-out infinite;animation-delay:var(--d,0s)}
 @keyframes tw{0%,100%{opacity:0;transform:scale(.5)}50%{opacity:1;transform:scale(1.25)}}
-.btn{position:relative;overflow:hidden;display:flex;align-items:center;gap:14px;width:100%;margin:0 0 12px;padding:14px 20px 14px 16px;border-radius:40px;text-decoration:none;color:#fff;font:inherit;text-align:left;cursor:pointer;background:rgba(255,255,255,.07);border:1px solid rgba(217,180,95,.4);box-shadow:0 14px 26px rgba(0,0,0,.6),0 4px 0 rgba(0,0,0,.35),0 0 0 1px rgba(0,0,0,.25);transition:transform .18s}
+.btn{position:relative;overflow:hidden;display:flex;align-items:center;gap:14px;width:100%;margin:0 0 12px;padding:14px 20px 14px 16px;border-radius:40px;text-decoration:none;color:#fff;font:inherit;text-align:left;cursor:pointer;background:linear-gradient(rgba(255,255,255,.07),rgba(255,255,255,.07)),#0C0805;border:1px solid rgba(217,180,95,.4);box-shadow:0 14px 26px rgba(0,0,0,.6),0 4px 0 rgba(0,0,0,.35),0 0 0 1px rgba(0,0,0,.25);transition:transform .18s}
 .btn:hover{transform:translateY(-2px)}
 .btn:active{transform:translateY(2px) scale(.985)}
 .btn::after{content:"";position:absolute;top:0;bottom:0;left:0;width:34%;pointer-events:none;will-change:transform;background:linear-gradient(100deg,transparent,rgba(255,255,255,.2),transparent);transform:translateX(-170%) skewX(-18deg);animation:shn 6s ease-in-out infinite both;animation-delay:var(--d,0s)}
@@ -64,7 +64,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--y);outline-offset:3
 .pv{left:20px}.nx{right:20px}
 @media(hover:none){.nv{display:none}}
 .igbox{position:relative;margin:0 0 20px;padding:14px 14px 10px;border-radius:24px;background:linear-gradient(180deg,#22170B,#0D0905);border:1px solid var(--line);box-shadow:0 16px 32px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.14);overflow:hidden}
-.ighd{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none;padding:8px 16px 8px 8px;margin:0 0 12px;border-radius:40px;background:rgba(255,255,255,.07);border:1px solid rgba(217,180,95,.4);box-shadow:0 14px 26px rgba(0,0,0,.6),0 4px 0 rgba(0,0,0,.35),0 0 0 1px rgba(0,0,0,.25)}
+.ighd{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none;padding:8px 16px 8px 8px;margin:0 0 12px;border-radius:40px;background:linear-gradient(rgba(255,255,255,.07),rgba(255,255,255,.07)),#0C0805;border:1px solid rgba(217,180,95,.4);box-shadow:0 14px 26px rgba(0,0,0,.6),0 4px 0 rgba(0,0,0,.35),0 0 0 1px rgba(0,0,0,.25)}
 .ighd .ic{flex:0 0 44px;width:44px;height:44px}
 .ighd .ic svg{width:24px;height:24px}
 .ighd .t b{font-size:16px}.ighd .t span{font-size:13px;color:#E8D9BC}
